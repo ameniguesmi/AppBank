@@ -1,0 +1,14 @@
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.AccountForm.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.BalanceForm.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.CustomerForm.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.MainForm.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.Properties.Resources.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.TransactionForm.resources
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\AppBank\AppBank\bin\Debug\AppBank.exe.config
+C:\Users\lenovo\source\repos\AppBank\AppBank\bin\Debug\AppBank.exe
+C:\Users\lenovo\source\repos\AppBank\AppBank\bin\Debug\AppBank.pdb
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.exe
+C:\Users\lenovo\source\repos\AppBank\AppBank\obj\Debug\AppBank.pdb

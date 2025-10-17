@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\AppBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|c:\\users\\lenovo\\source\\repos\\appbank\\appbank\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|c:\\users\\lenovo\\source\\repos\\appbank\\appbank\\accountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\accountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|c:\\users\\lenovo\\source\\repos\\appbank\\appbank\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\transactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\transactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\balanceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\balanceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\transactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\transactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|C:\\Users\\lenovo\\source\\repos\\AppBank\\appbank\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5E8CD7-8FE7-49BE-B470-EA0378C7989F}|AppBank\\AppBank.csproj|solutionrelative:appbank\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AppBank||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\AccountForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.cs [Design]",
+              "RelativeToolTip": "AppBank\\AccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:50:22.385Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountForm.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\AccountForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.cs",
+              "RelativeToolTip": "AppBank\\AccountForm.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAAE8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:26:29.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BalanceForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\BalanceForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.cs [Design]",
+              "RelativeToolTip": "AppBank\\BalanceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:27:27.628Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.cs [Design]",
+              "RelativeToolTip": "AppBank\\CustomerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:49:38.627Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.cs",
+              "RelativeToolTip": "AppBank\\CustomerForm.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAADAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:55:37.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.Designer.cs",
+              "RelativeDocumentMoniker": "AppBank\\CustomerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\CustomerForm.Designer.cs",
+              "RelativeToolTip": "AppBank\\CustomerForm.Designer.cs",
+              "ViewState": "AQIAAIUAAAAAAAAAAAAjwJUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T10:16:56.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.Designer.cs",
+              "RelativeDocumentMoniker": "AppBank\\AccountForm.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AccountForm.Designer.cs",
+              "RelativeToolTip": "AppBank\\AccountForm.Designer.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAjwFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T10:41:41.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\TransactionForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\TransactionForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\TransactionForm.cs [Design]",
+              "RelativeToolTip": "AppBank\\TransactionForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:50:44.145Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "AppBank\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\DatabaseHelper.cs",
+              "RelativeToolTip": "AppBank\\DatabaseHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:53:41.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\MainForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\MainForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\MainForm.cs [Design]",
+              "RelativeToolTip": "AppBank\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:48:38.505Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TransactionForm.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\TransactionForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\TransactionForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\TransactionForm.cs",
+              "RelativeToolTip": "AppBank\\TransactionForm.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAE0AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:55:12.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BalanceForm.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\BalanceForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.cs",
+              "RelativeToolTip": "AppBank\\BalanceForm.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:45:07.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BalanceForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.Designer.cs",
+              "RelativeDocumentMoniker": "AppBank\\BalanceForm.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\BalanceForm.Designer.cs",
+              "RelativeToolTip": "AppBank\\BalanceForm.Designer.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAWwCkAAABwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:43:31.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\MainForm.cs",
+              "RelativeDocumentMoniker": "AppBank\\MainForm.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\MainForm.cs",
+              "RelativeToolTip": "AppBank\\MainForm.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:42:02.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppBank",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AppBank.csproj",
+              "RelativeDocumentMoniker": "AppBank\\AppBank.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\AppBank\\AppBank\\AppBank.csproj",
+              "RelativeToolTip": "AppBank\\AppBank.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-16T08:50:21.156Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
